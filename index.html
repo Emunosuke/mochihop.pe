@@ -328,7 +328,7 @@ a.share:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
       var line = "あなたが" + wa.result + "なら あたしは" + wb.result + "だよ";
       pairEl.textContent = line;
       var shareEl = document.getElementById("share-x");
-      shareEl.href = "https://x.com/intent/post?text=" + encodeURIComponent(line + "\n#散歩の邪魔ルーレット");
+      shareEl.href = "https://x.com/intent/post?text=" + encodeURIComponent(line + "\n#散歩の邪魔ルーレット") + "&url=" + encodeURIComponent("https://emunosuke.github.io/mochihop.pe/");
       shareEl.hidden = false;
       renderShot(wa.result, wb.result);
     }
